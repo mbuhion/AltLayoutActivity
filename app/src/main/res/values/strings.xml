@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">FancyScreen</string>
+    <string name="label_email">Email</string>
+    <string name="label_extension">Extension</string>
+    <string name="label_department">Department</string>
+    <string name="label_supervisor">Supervisor</string>
+    <string name="label_direct_reports">Direct Reports</string>
 </resources>
